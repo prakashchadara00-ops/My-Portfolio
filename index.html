@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakash Chadara | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #111827;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .home {
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .home h1 {
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        .home h1 span {
+            color: #38bdf8;
+        }
+
+        .home p {
+            color: #cbd5e1;
+            font-size: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 28px;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        section {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 35px;
+            color: #38bdf8;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 15px;
+            width: 280px;
+            transition: 0.3s;
+            border: 1px solid #334155;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #38bdf8;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #1e293b;
+            padding: 12px 25px;
+            margin: 10px;
+            border-radius: 25px;
+            border: 1px solid #38bdf8;
+        }
+
+        .contact p {
+            margin: 10px;
+            color: #cbd5e1;
+        }
+
+        footer {
+            text-align: center;
+            background: #111827;
+            padding: 20px;
+            color: #94a3b8;
+        }
+
+        #menuBtn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 26px;
+            cursor: pointer;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                padding: 18px 5%;
+            }
+
+            #menuBtn {
+                display: block;
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 65px;
+                left: 0;
+                width: 100%;
+                background: #111827;
+                padding: 20px;
+            }
+
+            nav.active {
+                display: flex;
+                flex-direction: column;
+            }
+
+            nav a {
+                margin: 10px;
+            }
+
+            .home h1 {
+                font-size: 38px;
+            }
+
+            section {
+                padding: 60px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Prakash.</h2>
+
+        <button id="menuBtn" onclick="toggleMenu()">☰</button>
+
+        <nav id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <h1>Hello, I'm <span>Prakash Chadara</span></h1>
+        <p>Diploma Student | Future Professional | Learner</p>
+        <p>From Bajura, Sudurpashchim Province, Nepal</p>
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            My name is Prakash Chadara. I am a diploma student
+            studying at Kisan Polytechnic Institute. I belong to
+            Bajura, Sudurpashchim Province, Nepal.
+            I am passionate about learning new things, developing
+            my skills and building a successful future.
+        </p>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2>My Education</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Diploma Student</h3>
+                <p><b>College:</b> Kisan Polytechnic Institute</p>
+                <p><b>Batch:</b> 2081</p>
+                <p><b>Level:</b> Diploma</p>
+            </div>
+
+            <div class="card">
+                <h3>My Location</h3>
+                <p>Bajura</p>
+                <p>Sudurpashchim Province</p>
+                <p>Nepal</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Communication</span>
+            <span>Problem Solving</span>
+            <span>Teamwork</span>
+            <span>Learning</span>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+        <p><b>Name:</b> Prakash Chadara</p>
+        <p><b>Address:</b> Bajura, Nepal</p>
+        <p><b>College:</b> Kisan Polytechnic Institute</p>
+        <p>Feel free to connect with me!</p>
+
+        <a href="mailto:your-email@example.com" class="btn">
+            Email Me
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Prakash Chadara | All Rights Reserved</p>
+        <p>Designed with ❤️ using HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("navbar")
+                .classList.toggle("active");
+        }
+
+        // Close mobile menu after clicking a link
+        document.querySelectorAll("#navbar a").forEach(link => {
+            link.addEventListener("click", () => {
+                document.getElementById("navbar")
+                    .classList.remove("active");
+            });
+        });
+
+        // Welcome message
+        console.log("Welcome to Prakash Chadara's Portfolio!");
+    </script>
+
+</body>
+</html>
